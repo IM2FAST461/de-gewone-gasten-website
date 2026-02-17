@@ -1,0 +1,82 @@
+/* Stoere stijl voor De Gewone Gasten */
+
+body {
+    margin: 0;
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    background: #0d0d0d;
+    color: #ffffff;
+}
+
+nav {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #d00000;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 25px;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    color: #d00000;
+}
+
+header {
+    background: url('https://images.unsplash.com/photo-1522199710521-0729dffd8c05?auto=format&fit=crop&w=1200&q=80') center/cover;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+    text-shadow: 3px 3px 10px black;
+    border-bottom: 4px solid #d00000;
+}
+
+header h1 {
+    font-size: 60px;
+    margin: 0;
+}
+
+header p {
+    font-size: 22px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 30px;
+    margin: 25px 0;
+    border-left: 5px solid #d00000;
+    border-right: 5px solid #d00000;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.2);
+}
+
+.card h2 {
+    font-size: 32px;
+}
+
+button, .button {
+    background: #d00000;
+    padding: 15px 25px;
+    border: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover, .button:hover {
+    background: #ff0000;
+}
